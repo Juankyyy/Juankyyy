@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 342" role="img" aria-labelledby="title description">
+  <title id="title">Hey, I’m Juanky — From ideas to interfaces.</title>
+  <desc id="description">A collection of apps, websites, and experiments I’ve worked on.</desc>
+
+  <defs>
+    <linearGradient id="grid-fade" x1="312" x2="746" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#fff" stop-opacity=".26"/>
+      <stop offset=".71" stop-color="#fff" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="grid-mask" x="312" y="0" width="588" height="342" maskUnits="userSpaceOnUse">
+      <rect x="312" width="588" height="342" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="banner-edges">
+      <rect width="900" height="342" rx="12"/>
+    </clipPath>
+    <filter id="sweep-light" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <!-- Add 29/255 to each channel, preserving the contrast between tiles. -->
+      <feComponentTransfer>
+        <feFuncR type="linear" intercept=".11372549"/>
+        <feFuncG type="linear" intercept=".11372549"/>
+        <feFuncB type="linear" intercept=".11372549"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <style>
+    .wave { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .wave {
+        filter: url(#sweep-light);
+        animation: light-pass 8.5s ease-in-out infinite;
+        animation-delay: calc(var(--distance-from-right) * .38s - .35s);
+      }
+    }
+
+    @keyframes light-pass {
+      0%, 36%, 100% { opacity: 0; }
+      11% { opacity: .66; }
+      23% { opacity: .24; }
+    }
+  </style>
+
+  <g clip-path="url(#banner-edges)">
+    <rect width="900" height="342" fill="#111"/>
+    <g mask="url(#grid-mask)" shape-rendering="crispEdges">
+      <!-- Adjacent 49-unit tiles share edges, including where their tones differ. -->
+      <g id="column-1" transform="translate(312)">
+        <rect width="49" height="343" fill="#141414"/>
+      </g>
+      <g id="column-2" transform="translate(361)">
+        <rect width="49" height="98" fill="#141414"/>
+        <rect y="98" width="49" height="147" fill="#171717"/>
+        <rect y="245" width="49" height="98" fill="#141414"/>
+      </g>
+      <g id="column-3" transform="translate(410)">
+        <rect width="49" height="147" fill="#171717"/>
+        <rect y="147" width="49" height="49" fill="#1b1b1b"/>
+        <rect y="196" width="49" height="147" fill="#171717"/>
+      </g>
+      <g id="column-4" transform="translate(459)">
+        <rect width="49" height="49" fill="#171717"/>
+        <rect y="49" width="49" height="98" fill="#1b1b1b"/>
+        <rect y="147" width="49" height="49" fill="#171717"/>
+        <rect y="196" width="49" height="98" fill="#1b1b1b"/>
+        <rect y="294" width="49" height="49" fill="#171717"/>
+      </g>
+      <g id="column-5" transform="translate(508)">
+        <rect width="49" height="49" fill="#1b1b1b"/>
+        <rect y="49" width="49" height="49" fill="#171717"/>
+        <rect y="98" width="49" height="49" fill="#1b1b1b"/>
+        <rect y="147" width="49" height="49" fill="#202020"/>
+        <rect y="196" width="49" height="147" fill="#1b1b1b"/>
+      </g>
+      <g id="column-6" transform="translate(557)">
+        <rect width="49" height="98" fill="#1b1b1b"/>
+        <rect y="98" width="49" height="98" fill="#202020"/>
+        <rect y="196" width="49" height="49" fill="#262626"/>
+        <rect y="245" width="49" height="49" fill="#202020"/>
+        <rect y="294" width="49" height="49" fill="#1b1b1b"/>
+      </g>
+      <g id="column-7" transform="translate(606)">
+        <rect width="49" height="49" fill="#202020"/>
+        <rect y="49" width="49" height="49" fill="#262626"/>
+        <rect y="98" width="49" height="49" fill="#202020"/>
+        <rect y="147" width="49" height="98" fill="#262626"/>
+        <rect y="245" width="49" height="98" fill="#202020"/>
+      </g>
+      <g id="column-8" transform="translate(655)">
+        <rect width="49" height="49" fill="#262626"/>
+        <rect y="49" width="49" height="49" fill="#202020"/>
+        <rect y="98" width="49" height="49" fill="#262626"/>
+        <rect y="147" width="49" height="49" fill="#2d2d2d"/>
+        <rect y="196" width="49" height="49" fill="#202020"/>
+        <rect y="245" width="49" height="49" fill="#262626"/>
+        <rect y="294" width="49" height="49" fill="#202020"/>
+      </g>
+      <g id="column-9" transform="translate(704)">
+        <rect width="49" height="49" fill="#262626"/>
+        <rect y="49" width="49" height="98" fill="#2d2d2d"/>
+        <rect y="147" width="49" height="49" fill="#262626"/>
+        <rect y="196" width="49" height="49" fill="#2d2d2d"/>
+        <rect y="245" width="49" height="98" fill="#262626"/>
+      </g>
+      <g id="column-10" transform="translate(753)">
+        <rect width="49" height="49" fill="#2d2d2d"/>
+        <rect y="49" width="49" height="49" fill="#353535"/>
+        <rect y="98" width="49" height="49" fill="#2d2d2d"/>
+        <rect y="147" width="49" height="98" fill="#353535"/>
+        <rect y="245" width="49" height="98" fill="#2d2d2d"/>
+      </g>
+      <g id="column-11" transform="translate(802)">
+        <rect width="49" height="49" fill="#353535"/>
+        <rect y="49" width="49" height="49" fill="#2d2d2d"/>
+        <rect y="98" width="49" height="98" fill="#3e3e3e"/>
+        <rect y="196" width="49" height="49" fill="#353535"/>
+        <rect y="245" width="49" height="49" fill="#3e3e3e"/>
+        <rect y="294" width="49" height="49" fill="#353535"/>
+      </g>
+      <g id="column-12" transform="translate(851)">
+        <rect width="49" height="98" fill="#3e3e3e"/>
+        <rect y="98" width="49" height="49" fill="#464646"/>
+        <rect y="147" width="49" height="49" fill="#3e3e3e"/>
+        <rect y="196" width="49" height="49" fill="#464646"/>
+        <rect y="245" width="49" height="98" fill="#3e3e3e"/>
+      </g>
+
+      <!-- Reuse the same tile geometry for the right-to-left sweep. -->
+      <use class="wave" href="#column-12" style="--distance-from-right: 0"/>
+      <use class="wave" href="#column-11" style="--distance-from-right: 1"/>
+      <use class="wave" href="#column-10" style="--distance-from-right: 2"/>
+      <use class="wave" href="#column-9" style="--distance-from-right: 3"/>
+      <use class="wave" href="#column-8" style="--distance-from-right: 4"/>
+      <use class="wave" href="#column-7" style="--distance-from-right: 5"/>
+      <use class="wave" href="#column-6" style="--distance-from-right: 6"/>
+      <use class="wave" href="#column-5" style="--distance-from-right: 7"/>
+      <use class="wave" href="#column-4" style="--distance-from-right: 8"/>
+      <use class="wave" href="#column-3" style="--distance-from-right: 9"/>
+      <use class="wave" href="#column-2" style="--distance-from-right: 10"/>
+      <use class="wave" href="#column-1" style="--distance-from-right: 11"/>
+    </g>
+  </g>
+
+  <rect x=".5" y=".5" width="899" height="341" rx="12" fill="none" stroke="#393939"/>
+  <text x="48" y="68" fill="#b7b7b7" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2.5">HEY, I’M JUANKY</text>
+  <g fill="#f3f3f3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="74" font-weight="750" letter-spacing="-4.5">
+    <text x="44" y="146">From ideas</text>
+    <text x="44" y="216">to interfaces<tspan fill="#a6a6a6">.</tspan></text>
+  </g>
+  <text x="48" y="266" fill="#c0c0c0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21">
+    <tspan x="48">A collection of apps, websites, and</tspan>
+    <tspan x="48" dy="28">experiments I’ve worked on.</tspan>
+  </text>
+</svg>
