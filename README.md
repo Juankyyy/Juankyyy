@@ -65,15 +65,15 @@
 
 <table>
   <tr>
-    <td width="5%" valign="top"><code>01</code></td>
-    <td width="70%" valign="top">
+    <td width="48" valign="top"><code>01</code></td>
+    <td width="624" valign="top">
       <strong>InstaRush</strong><br>
       Save Instagram photos, reels, and stories to your Android gallery.
     </td>
-    <td width="15%" valign="top">
+    <td width="104" valign="top">
       <a href="https://github.com/Juankyyy/instarush/releases" aria-label="InstaRush releases">Releases</a>
     </td>
-    <td width="10%" valign="top">
+    <td width="72" valign="top">
       <a href="https://github.com/Juankyyy/instarush" aria-label="InstaRush source on GitHub">Source</a>
     </td>
   </tr>
